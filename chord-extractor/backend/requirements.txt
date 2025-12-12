@@ -1,0 +1,30 @@
+# FastAPI Backend Dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+websockets==12.0
+
+# Audio Processing (install separately based on system)
+# yt-dlp==2024.1.12
+# spleeter==2.4.0
+# librosa==0.10.1
+# madmom==0.16.1
+# openai-whisper==20231117
+
+# Database & Caching
+# redis==5.0.1
+# asyncpg==0.29.0
+# sqlalchemy==2.0.25
+
+# Utilities
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+aiofiles==23.2.1
+httpx==0.26.0
+
+# ML Dependencies (optional - for chord detection)
+# numpy==1.26.3
+# torch==2.1.2
+# torchaudio==2.1.2
+# tensorflow==2.15.0
